@@ -1,0 +1,37 @@
+# Секреты — никогда не коммитить
+.env
+
+# Внутренний контекст (не для репо)
+CONTEXT.md
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Alembic
+migrations/versions/*.py
+!migrations/versions/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
